@@ -162,6 +162,9 @@ on boot
     # Freezer setup
     write /dev/freezer/frozen/freezer.killable 1
 
+    # Freezer setup
+    write /dev/freezer/frozen/freezer.killable 1
+
     chown system /sys/devices/system/cpu/hyp_core_ctl/enable
     chown system /sys/devices/system/cpu/hyp_core_ctl/hcc_min_freq
     # add for MZ to write sa_dump
