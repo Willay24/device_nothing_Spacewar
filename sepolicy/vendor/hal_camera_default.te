@@ -3,3 +3,7 @@ typeattribute hal_camera_default vendor_hal_qspmhal_client;
 allow hal_camera_default vendor_xdsp_device:chr_file r_file_perms;
 
 binder_call(hal_camera_default, vendor_hal_qspmhal_default)
+
+type vendor_camera_sensor_prop, property_type;
+
+set_prop(hal_camera_default, vendor_camera_sensor_prop)

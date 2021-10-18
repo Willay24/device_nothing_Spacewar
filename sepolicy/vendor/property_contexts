@@ -1,2 +1,6 @@
+# Camera
+vendor.camera.sensor.    u:object_r:vendor_camera_sensor_prop:s0
+ro.boot.camera.config    u:object_r:vendor_camera_sensor_prop:s0
+
 # ADSP
 persist.vendor.fastrpc.hwid_version         u:object_r:vendor_adsprpc_prop:s0
