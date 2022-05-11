@@ -5,4 +5,4 @@ allow hal_camera_default vendor_xdsp_device:chr_file r_file_perms;
 binder_call(hal_camera_default, vendor_hal_qspmhal_default)
 
 set_prop(hal_camera_default, vendor_camera_sensor_prop)
-vendor_internal_prop(vendor_camera_sensor_prop)
+vendor_public_prop(vendor_camera_sensor_prop)
