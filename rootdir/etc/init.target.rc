@@ -283,6 +283,10 @@ on boot && property:persist.vendor.usb.controller.default=*
     stop vendor.cnss_diag
     stop cnss_diag
 
+    # Pocket sensor
+    chown system system /sys/class/touch/touch_dev/palm_sensor
+    chmod 0664 /sys/class/touch/touch_dev/palm_sensor
+
 on init && property:ro.boot.mode=charger
     mount_all /vendor/etc/charger_fw_fstab.qti --early
     write /sys/kernel/boot_adsp/boot 1
