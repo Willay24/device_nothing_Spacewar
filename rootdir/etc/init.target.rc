@@ -167,6 +167,7 @@ on boot
 
     chown system /sys/devices/system/cpu/hyp_core_ctl/enable
     chown system /sys/devices/system/cpu/hyp_core_ctl/hcc_min_freq
+    chmod 440 /proc/net/unix
     # add for MZ to write sa_dump
     chown system system /sys/dump_node
     chown system system /sys/dump_node/sa_dump
