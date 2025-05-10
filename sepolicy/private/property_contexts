@@ -14,3 +14,6 @@ persist.vendor.overlay.fp_model             u:object_r:system_fingerprint_prop:s
 persist.vendor.overlay.fp_serial            u:object_r:system_fingerprint_prop:s0
 persist.vendor.overlay.fp_vendor            u:object_r:system_fingerprint_prop:s0
 ro.bootloader.locked                        u:object_r:system_fingerprint_prop:s0
+
+# Perf
+sys.perf_mode_active                        u:object_r:exported3_system_prop:s0

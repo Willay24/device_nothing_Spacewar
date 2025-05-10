@@ -1,0 +1,2 @@
+# Thermal tile: let the parts app set the perf mode property
+set_prop(system_app, exported3_system_prop)
