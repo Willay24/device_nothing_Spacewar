@@ -1,4 +1,4 @@
-	#
+#
 # Copyright (C) 2022-2025 The LineageOS Project
 # Copyright (C) 2025-2026 The Evolution X Project
 # SPDX-License-Identifier: Apache-2.0
@@ -105,9 +105,6 @@ AUDIO_FEATURE_ENABLED_SVA_MULTI_STAGE := true
 BOARD_SUPPORTS_OPENSOURCE_STHAL := true
 BOARD_SUPPORTS_SOUND_TRIGGER := true
 BOARD_USES_ALSA_AUDIO := true
-
-# Camera
-TARGET_CAMERA_OVERRIDE_FORMAT_FROM_RESERVED := true
 
 # Display
 TARGET_SCREEN_DENSITY := 420
