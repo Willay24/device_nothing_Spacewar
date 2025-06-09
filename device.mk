@@ -332,6 +332,9 @@ PRODUCT_PACKAGES += \
     init.lahaina.perf.rc \
     init.lahaina.perf.sh
 
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/rootdir/etc/init.nt.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.nt.rc
+
 # IPACM
 PRODUCT_PACKAGES += \
     ipacm \
