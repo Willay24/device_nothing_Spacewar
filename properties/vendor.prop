@@ -93,8 +93,8 @@ ro.bluetooth.powerstats.disable=true
 # Camera
 persist.vendor.camera.logInfoMask=false
 persist.vendor.camera.perflock.enable=0
-persist.vendor.camera.privapp.list=org.codeaurora.snapcam,lv.mcprotector.mcpro24fps
-vendor.camera.aux.packagelist=com.android.camera,org.lineageos.aperture,org.lineageos.aperture.dev,com.snapchat.android
+persist.vendor.camera.privapp.list=org.codeaurora.snapcam,lv.mcprotector.mcpro24fps,com.nothing.camera
+vendor.camera.aux.packagelist=com.android.camera,org.lineageos.aperture,org.lineageos.aperture.dev,com.snapchat.android,com.nothing.camera
 
 # Crypto
 ro.crypto.dm_default_key.options_format.version=2
