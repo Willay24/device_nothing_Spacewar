@@ -1,2 +1,5 @@
 # Audio
 get_prop(platform_app, audio_config_prop)
+
+# Camera
+r_dir_file(platform_app, vendor_sysfs_msm_subsys)
