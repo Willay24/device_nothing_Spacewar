@@ -309,12 +309,14 @@
       <item>1018</item>      <!--  10000+ -->
     </array>
 
-    <!-- Nonlinear coefficients for maximum panel brightness of 500 nits -->
-    <string-array name="config_reduceBrightColorsCoefficientsNonlinear">
-        <!-- a-coefficient --> <item>-0.4553233597</item>
-        <!-- b-coefficient --> <item>-0.2380196976</item>
-        <!-- y-intercept --> <item>0.9801096801</item>
-    </string-array>
+    <!-- An array describing the screen's backlight values corresponding to the brightness
+         values in the config_screenBrightnessNits array.
+         This array should be equal in size to 
+    config_screenBrightnessBacklight. --> 
+    <integer-array name="config_screenBrightnessBacklight">
+        <item>1</item>
+        <item>255</item>
+    </integer-array>
 
     <!-- Linear coefficients for maximum panel brightness of 500 nits -->
     <string-array name="config_reduceBrightColorsCoefficients">
