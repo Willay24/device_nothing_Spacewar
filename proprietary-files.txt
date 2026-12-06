@@ -114,7 +114,6 @@ vendor/lib64/libadiertac.so
 # Audio amplifier
 vendor/firmware/tfa98xx.cnt
 # Audio configs
-vendor/etc/audio/sku_yupik/audio_io_policy.conf
 vendor/etc/audio/sku_yupik/audio_platform_info_intcodec.xml
 vendor/etc/audio/sku_yupik/audio_tuning_mixer.txt
 vendor/etc/audio/sku_yupik/sound_trigger_mixer_paths_yupikqrd.xml
